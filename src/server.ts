@@ -1,5 +1,5 @@
 function welcome(name: string) {
-     return 'Welcome ' + name
+    return 'Welcome ' + name
 }
-
-console.log(welcome('Zubin'))
+welcome('Zubin')
+// console.log(welcome('Zubin'));
