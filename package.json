@@ -4,7 +4,7 @@
     "description": "The User Management Service ",
     "main": "index.js",
     "scripts": {
-        "dev": "node src/server.js",
+        "dev": "node dist/server.js",
         "format:fix": "prettier . --write",
         "format:check": "prettier . --check",
         "lint:fix": "eslint . --fix",
@@ -32,5 +32,8 @@
             "npm run format:fix",
             "npm run lint:fix"
         ]
+    },
+    "dependencies": {
+        "dotenv": "^18.0.10"
     }
 }
